@@ -1,0 +1,42 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'il.menubudget.app'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'il.menubudget.app'
+        minSdk 24
+        targetSdk 34
+        // Raise both numbers for every new APK; update.json must carry the same app_code.
+        versionCode 1
+        versionName '1.0.0'
+    }
+
+    signingConfigs {
+        release {
+            storeFile file('../keystore/release.jks')
+            storePassword 'menubudget'
+            keyAlias 'menubudget'
+            keyPassword 'menubudget'
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.release
+        }
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
