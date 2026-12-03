@@ -2,7 +2,7 @@
   "app_code": 1,
   "app_version": "1.0.0",
   "apk_url": "https://github.com/dejure-xvii/menu-budget/releases/latest/download/menu-budget.apk",
-  "web_version": 1,
-  "notes_ru": "Первая версия.",
-  "notes_he": "גרסה ראשונה."
+  "web_version": 2,
+  "notes_ru": "Добавлена версия для iPhone.",
+  "notes_he": "נוספה גרסה לאייפון."
 }

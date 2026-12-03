@@ -2,7 +2,9 @@
 
 Android-приложение: меню на день, неделю или месяц под бюджет семьи и цены Рами Леви или Хаци Хинам, со списком покупок и рецептами. Работает на русском и иврите.
 
-**Скачать APK:** https://github.com/dejure-xvii/menu-budget/releases/latest/download/menu-budget.apk
+**Скачать APK (Android):** https://github.com/dejure-xvii/menu-budget/releases/latest/download/menu-budget.apk
+
+**iPhone:** открыть https://dejure-xvii.github.io/menu-budget/ в Safari → «Поделиться» → «На экран „Домой“».
 
 ## Как устроено
 
